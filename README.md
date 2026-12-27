@@ -1,0 +1,62 @@
+# もずるみ（Android）
+
+**もずるみ**（Mozlumi）は、Android 用の日本語入力です。パソコン版の[もずるみ](https://github.com/Curren-Lumi-Project/mozlumi)と同じく Mozc をもとにしていて、スマホの中で動く AI のモデル「[カレンミックス](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf)」（Curren mix v1 small）で、フリック入力と QWERTY のローマ字入力の打ち間違いを直します。
+
+このリポジトリには、配布用の APK と説明だけを置いています。
+
+> いまは β 版（0.1.0）です。うまく動かないところがあるかもしれません。
+
+## できること
+
+- 12 キーのフリック入力（かな・英字・数字）
+- QWERTY のかな（ローマ字入力）。設定の「かなは QWERTY（ローマ字入力）」で切り替えます（初めは切）
+- QWERTY の英字、記号と絵文字の一覧
+- 明るい表示と暗い表示
+- AI の変換と、打ち間違いの直し。AI はスマホの中だけで動きます
+
+## インターネットにつながりません
+
+- もずるみには、インターネットにつなぐ権限（INTERNET）がありません。打った文が外に送られることはありません
+- アプリが求める権限は、日本語入力として動くためのもの（BIND_INPUT_METHOD）と、キーを押したときの振動（VIBRATE）だけです
+- 打った文・候補・前の文を、ログに書きません
+
+## 動く端末
+
+- Android 10 以上、arm64（64 ビットの ARM）の端末
+- AI（カレンミックス）を使うには、CPU が i8mm などの命令に対応している必要があります。対応していない端末では、AI を使わない Mozc の変換だけで動きます（アプリを開いた画面の「試し打ち」のところに「AI なし」と出ます）
+- 動作を確かめた端末：Galaxy S26、Galaxy A56
+- AI のモデルが入っているので、APK は約 120 MB あります
+
+## 入れ方
+
+1. [Releases](../../releases) から `Mozlumi-0.1.0-arm64-v8a.apk` をダウンロードします
+2. 同じところにある SHA-256 と、ダウンロードしたファイルの SHA-256 が同じことを確かめます
+3. 「提供元不明のアプリ」のインストールを許可して、APK を開いて入れます
+4. 端末の設定のキーボードの一覧で「もずるみ」をオンにして、使うキーボードを「もずるみ」に切り替えます
+
+アップデートは、このリポジトリの Releases だけで配ります（自動ではアップデートしません）。
+
+新しい版が出たときに知らせがほしいときは、このリポジトリの「Watch」→「Custom」で「Releases」に印を付けてください（GitHub のアカウントが要ります）。もずるみはインターネットにつながらないので、アプリからはお知らせしません。
+
+## ライセンス
+
+- もずるみ：Mozc・Mozkey と同じく 3-Clause BSD License（サードパーティのものを除く）
+- カレンミックス（Curren mix v1 small）：CC BY-SA 4.0。Miwa-Keita の [zenz-v3.2-small](https://huggingface.co/Miwa-Keita/zenz-v3.2-small)（CC BY-SA 4.0）を Curren Lumi Project が追加学習したものです
+- llama.cpp：MIT License
+- 辞書・Material Symbols・アイコンの「も」の字形（Zen Maru Gothic、SIL Open Font License 1.1）など、ほかのものの表示は、アプリの中のライセンスの画面にあります
+
+もずるみは Google のものではありません。Mozc は Google が公開しているオープンソースの日本語入力です。
+
+---
+
+# Mozlumi for Android (English)
+
+Mozlumi is a Japanese input method for Android. Like the [desktop version](https://github.com/Curren-Lumi-Project/mozlumi), it is based on Mozc. An on-device AI model, [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf), corrects typing mistakes of 12-key flick input and QWERTY romaji input.
+
+This repository holds only the release APK and documents. This is a beta (0.1.0).
+
+- No internet access: the app has no INTERNET permission. It asks only for BIND_INPUT_METHOD and VIBRATE, and it does not log what you type.
+- Requirements: Android 10 or later, arm64. The AI needs a CPU with i8mm and related instructions; on other devices Mozlumi works with Mozc's conversion only (the app's main screen shows "AI なし"). Tested on Galaxy S26 and Galaxy A56.
+- Updates are published only in this repository's Releases. To be notified, use Watch → Custom → Releases on this repository (a GitHub account is needed). The app itself cannot notify you, because it has no internet access.
+- Licenses: Mozlumi is under the 3-Clause BSD License, like Mozc and Mozkey (except third-party parts). Curren mix v1 small is under CC BY-SA 4.0, fine-tuned by Curren Lumi Project from Miwa-Keita's zenz-v3.2-small (CC BY-SA 4.0). llama.cpp is under the MIT License. Other notices are in the app's license screen.
+- Mozlumi is not a Google product.
