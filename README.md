@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://note.curren-lumi.blog/wp-content/uploads/2026/12/mozlumi_android_icon_512.png" width="112" height="112" alt="Mozlumi for Android icon">
+  <img src="images/icon.png" width="112" height="112" alt="Mozlumi for Android icon">
 </p>
 
 # Mozlumi for Android（もずるみ）
