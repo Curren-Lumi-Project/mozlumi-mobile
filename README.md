@@ -4,7 +4,7 @@
 
 このリポジトリには、配布用の APK と説明だけを置いています。
 
-> いまは β 版（0.1.1）です。うまく動かないところがあるかもしれません。
+> いまは β 版（0.1.2）です。うまく動かないところがあるかもしれません。
 
 ## できること
 
@@ -14,6 +14,7 @@
 - 明るい表示と暗い表示
 - AI の変換と、打ち間違いの直し。AI はスマホの中だけで動きます
 - パソコン版と同じ追加辞書 11 種類（アニメ・漫画・ゲーム、地元チェーン店、オーディオなど）。Android 版では、いつも全部オンです
+- 打っていないときに、候補の帯から全選択・切り取り・コピー・貼り付け。もずるみは、コピーした中身を読んだり覚えたりしません
 
 ## インターネットにつながりません
 
@@ -55,10 +56,11 @@
 
 Mozlumi is a Japanese input method for Android. Like the [desktop version](https://github.com/Curren-Lumi-Project/mozlumi), it is based on Mozc. An on-device AI model, [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf), corrects typing mistakes of 12-key flick input and QWERTY romaji input.
 
-This repository holds only the release APK and documents. This is a beta (0.1.1).
+This repository holds only the release APK and documents. This is a beta (0.1.2).
 
 - No internet access: the app has no INTERNET permission. It asks only for BIND_INPUT_METHOD and VIBRATE, and it does not log what you type.
 - Additional dictionaries: the same 11 dictionaries as the desktop version (such as anime, manga and games, local chains, and audio). On Android, all of them are always on.
+- Select all, cut, copy and paste from the candidate bar while you are not typing. Mozlumi does not read or keep what you copy.
 - Requirements: Android 10 or later, arm64. The AI needs a CPU with i8mm and related instructions; on other devices Mozlumi works with Mozc's conversion only (the app's main screen shows "AI なし"). Tested on Galaxy S26 and Galaxy A56.
 - Updates are published only in this repository's Releases. To be notified, use Watch → Custom → Releases on this repository (a GitHub account is needed). The app itself cannot notify you, because it has no internet access.
 - Licenses: Mozlumi is under the 3-Clause BSD License, like Mozc and Mozkey (except third-party parts). Curren mix v1 small is under CC BY-SA 4.0, fine-tuned by Curren Lumi Project from Miwa-Keita's zenz-v3.2-small (CC BY-SA 4.0). The additional dictionaries are under CC BY-SA 4.0, selected by Curren Lumi Project based on information from Japanese Wikipedia and Wikidata. llama.cpp is under the MIT License. Other notices are in the app's license screen.
