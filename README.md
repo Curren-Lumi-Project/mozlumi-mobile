@@ -28,6 +28,7 @@
 - AI（カレンミックス）を使うには、CPU が i8mm などの命令に対応している必要があります。対応していない端末では、AI を使わない Mozc の変換だけで動きます（アプリを開いた画面の「試し打ち」のところに「AI なし」と出ます）
 - 動作を確かめた端末：Galaxy S26、Galaxy A56
 - AI のモデルが入っているので、APK は約 120 MB あります
+- β 版のため、機種によっては打てなくなることがあります。ロック画面で打てなくなったときは、スマホを再起動してください。再起動した直後のロック画面では、スマホに最初から入っているキーボードでパスワードを入れられます
 
 ## 入れ方
 
@@ -62,6 +63,7 @@ This repository holds only the release APK and documents. This is a beta (0.1.2)
 - Additional dictionaries: the same 11 dictionaries as the desktop version (such as anime, manga and games, local chains, and audio). On Android, all of them are always on.
 - Select all, cut, copy and paste from the candidate bar while you are not typing. Mozlumi does not read or keep what you copy.
 - Requirements: Android 10 or later, arm64. The AI needs a CPU with i8mm and related instructions; on other devices Mozlumi works with Mozc's conversion only (the app's main screen shows "AI なし"). Tested on Galaxy S26 and Galaxy A56.
+- This is a beta, and typing may not work on some devices. If you cannot type on the lock screen, restart your phone: right after a restart, the lock screen uses the keyboard that came with your phone.
 - Updates are published only in this repository's Releases. To be notified, use Watch → Custom → Releases on this repository (a GitHub account is needed). The app itself cannot notify you, because it has no internet access.
 - Licenses: Mozlumi is under the 3-Clause BSD License, like Mozc and Mozkey (except third-party parts). Curren mix v1 small is under CC BY-SA 4.0, fine-tuned by Curren Lumi Project from Miwa-Keita's zenz-v3.2-small (CC BY-SA 4.0). The additional dictionaries are under CC BY-SA 4.0, selected by Curren Lumi Project based on information from Japanese Wikipedia and Wikidata. llama.cpp is under the MIT License. Other notices are in the app's license screen.
 - Mozlumi is not a Google product.
