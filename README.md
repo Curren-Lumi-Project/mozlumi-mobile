@@ -1,73 +1,127 @@
-# もずるみ（Android）
+<p align="center">
+  <img src="https://note.curren-lumi.blog/wp-content/uploads/2026/12/mozlumi_android_icon_512.png" width="112" height="112" alt="Mozlumi for Android icon">
+</p>
 
-**もずるみ**（Mozlumi）は、Android 用の日本語入力です。パソコン版の[もずるみ](https://github.com/Curren-Lumi-Project/mozlumi)と同じく Mozc をもとにしていて、スマホの中で動く AI のモデル「[カレンミックス](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf)」（Curren mix v1 small）で、フリック入力と QWERTY のローマ字入力の打ち間違いを直します。
+# Mozlumi for Android（もずるみ）
 
-このリポジトリには、配布用の APK と説明だけを置いています。
-
-> いまは β 版（0.1.3）です。うまく動かないところがあるかもしれません。
-
-## できること
-
-- 12 キーのフリック入力（かな・英字・数字）
-- QWERTY のかな（ローマ字入力）。設定の「かなは QWERTY（ローマ字入力）」で切り替えます（初めは切）
-- QWERTY の英字、記号と絵文字の一覧
-- テーマは「ライト」、オレンジの枠の「もずるみカラー」、枠のない「ダーク」。初めは端末に合わせて、明るい表示のときは「ライト」、暗い表示のときは「もずるみカラー」になります
-- AI の変換と、打ち間違いの直し。かなのフリックでは、押した場所や指を動かした向きも手がかりにします。AI はスマホの中だけで動きます
-- パソコン版と同じ追加辞書 11 種類（アニメ・漫画・ゲーム、地元チェーン店、オーディオなど）。Android 版では、いつも全部オンです
-- 打っていないときに、候補の帯から全選択・切り取り・コピー・貼り付け。もずるみは、コピーした中身を読んだり覚えたりしません
-
-## インターネットは「更新を確認」を押したときだけ使います
-
-- 変換はすべてスマホの中で行います。打った文・覚えた言葉・設定を外に送ることはありません
-- インターネットにつなぐのは、設定の「更新を確認」を押したときだけです。つなぐ相手は GitHub だけで、新しい版があるかを調べ、あればダウンロードします。GitHub には、Web ページを開いたときと同じように、IP アドレスなどの接続の情報が伝わります
-- 自動で更新を確認したり、裏で通信したりはしません
-- アプリが求める権限は、日本語入力として動くためのもの（BIND_INPUT_METHOD）、キーを押したときの振動（VIBRATE）、更新のためのもの（INTERNET・REQUEST_INSTALL_PACKAGES）だけです
-- 打った文・候補・前の文を、ログに書きません。フリックで押した場所は、その文を打っているあいだだけメモリに置きます
-
-## 動く端末
-
-- Android 10 以上、arm64（64 ビットの ARM）の端末
-- AI（カレンミックス）は、対応している CPU を積んだ端末でだけ動きます。対応していない端末では、もずるみが自動で見分けて、AI を使わずにいつもどおり変換します（アプリの画面と設定に、そのことが出ます）。動く端末・動かない端末の例は、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/)にあります
-- 動作を確かめた端末：Galaxy S26、Galaxy A56
-- AI のモデルが入っているので、APK は約 120 MB あります
-- β 版のため、機種によっては打てなくなることがあります。ロック画面で打てなくなったときは、スマホを再起動してください。再起動した直後のロック画面では、スマホに最初から入っているキーボードでパスワードを入れられます
-
-## 入れ方
-
-1. [最新版の APK](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)（`Mozlumi_android_arm64.apk`）をダウンロードします。版の番号付きの同じファイルは [Releases](../../releases) にあります
-2. Releases にある `.sha256` のファイルの値と、ダウンロードしたファイルの SHA-256 が同じことを確かめます
-3. APK を開いて入れます。ダウンロードに使ったアプリ（Chrome など）からのインストールを許可するかを聞かれたら、「設定」で「この提供元のアプリを許可」をオンにします。Galaxy で「自動ブロッカー」がオンのときは、「設定」→「セキュリティおよびプライバシー」→「自動ブロッカー」で、いったんオフにします
-4. もずるみを開いて「キーボードを有効にする」で「もずるみ」をオンにし、「キーボードを切り替える」で選びます
-
-0.1.3 からは、設定のいちばん下の「更新を確認」で、新しい版に更新できます。0.1.2 までの版からは、上の手順で新しい版を上から入れてください（設定や覚えた言葉は残ります）。アップデートは、このリポジトリの Releases だけで配ります。自動ではアップデートしません。
-
-新しい版が出たときに知らせがほしいときは、このリポジトリの「Watch」→「Custom」で「Releases」に印を付けてください（GitHub のアカウントが要ります）。もずるみは自動では通信しないので、アプリからはお知らせしません。
-
-## ライセンス
-
-- もずるみ：Mozc・Mozkey と同じく 3-Clause BSD License（サードパーティのものを除く）
-- カレンミックス（Curren mix v1 small）：CC BY-SA 4.0。Miwa-Keita の [zenz-v3.2-small](https://huggingface.co/Miwa-Keita/zenz-v3.2-small)（CC BY-SA 4.0）を Curren Lumi Project が追加学習したものです
-- 追加辞書：CC BY-SA 4.0。日本語版ウィキペディアと Wikidata の情報をもとに、Curren Lumi Project が選んで作りました
-- llama.cpp：MIT License
-- 辞書・Material Symbols・アイコンの「も」の字形（Zen Maru Gothic、SIL Open Font License 1.1）など、ほかのものの表示は、アプリの中のライセンスの画面にあります
-
-もずるみは Google のものではありません。Mozc は Google が公開しているオープンソースの日本語入力です。
+[日本語](#日本語) | [English](#english)
 
 ---
 
-# Mozlumi for Android (English)
+## 日本語
 
-Mozlumi is a Japanese input method for Android. Like the [desktop version](https://github.com/Curren-Lumi-Project/mozlumi), it is based on Mozc. An on-device AI model, [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf), corrects typing mistakes of 12-key flick input and QWERTY romaji input.
+Mozlumi for Android（もずるみの Android 版）は、Android 用の非公式の日本語入力です。[パソコン版の Mozlumi](https://github.com/Curren-Lumi-Project/mozlumi) と同じく [google/mozc](https://github.com/google/mozc) をもとにしていて、スマホの中で動く AI のモデル「[カレンミックス](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf)」（Curren mix v1 small）で、フリック入力と QWERTY のローマ字入力の打ち間違いを直します。Curren Lumi Project（カレン ルミリア）が管理しています。Mozkey および Google とは関係ありません。
 
-This repository holds only the release APK and documents. This is a beta (0.1.3).
+ダウンロードと使い方は、カレンラボの [もずるみ（Mozlumi）Android版](https://note.curren-lumi.blog/mozlumi-android/) にまとめています。
 
-- Internet use: Mozlumi connects only when you tap 「更新を確認」 (check for updates) in the settings, and only to GitHub, to look for a new version and download it. As with opening a web page, GitHub receives connection information such as your IP address. What you type, learned words and settings are never sent, and nothing is checked in the background. Permissions: BIND_INPUT_METHOD, VIBRATE, INTERNET and REQUEST_INSTALL_PACKAGES. It does not log what you type.
-- Typing correction: for kana flick input, Mozlumi also uses where you pressed and the direction of the flick. This stays in memory only while you are typing that sentence.
-- Themes: light, 「もずるみカラー」 (Mozlumi Color, dark with orange outlines) and 「ダーク」 (dark without outlines). By default, Mozlumi follows your device: light, or Mozlumi Color in dark mode.
-- Additional dictionaries: the same 11 dictionaries as the desktop version (such as anime, manga and games, local chains, and audio). On Android, all of them are always on.
-- Select all, cut, copy and paste from the candidate bar while you are not typing. Mozlumi does not read or keep what you copy.
-- Requirements: Android 10 or later, arm64. The AI runs only on devices with a supported CPU. On other devices, Mozlumi detects this and converts without the AI (the app and the settings show this). Tested on Galaxy S26 and Galaxy A56.
-- This is a beta, and typing may not work on some devices. If you cannot type on the lock screen, restart your phone: right after a restart, the lock screen uses the keyboard that came with your phone.
-- Updates are published only in this repository's Releases. From 0.1.3, you can update with 「更新を確認」 in the settings; from 0.1.2 or earlier, install the new APK over it. To be notified, use Watch → Custom → Releases on this repository (a GitHub account is needed). The app itself does not notify you, because it never connects automatically.
-- Licenses: Mozlumi is under the 3-Clause BSD License, like Mozc and Mozkey (except third-party parts). Curren mix v1 small is under CC BY-SA 4.0, fine-tuned by Curren Lumi Project from Miwa-Keita's zenz-v3.2-small (CC BY-SA 4.0). The additional dictionaries are under CC BY-SA 4.0, selected by Curren Lumi Project based on information from Japanese Wikipedia and Wikidata. llama.cpp is under the MIT License. Other notices are in the app's license screen.
-- Mozlumi is not a Google product.
+**最新版のダウンロード**: [Android 版（APK）](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
+
+> **β 版です**: いまは 0.1.3 です。うまく動かないところがあるかもしれません。このリポジトリには、配布用の APK と説明だけを置いています。
+
+> **外部との通信について**: 通信するのは、設定の「更新を確認」を押したときだけです（GitHub）。AI の変換を含め、変換はすべてスマホの中で行い、打った文・覚えた言葉・設定を外部に送ることはありません。
+
+### 主な機能
+
+- **キーボード**: 12 キーのフリック入力（かな・英字・数字）と、QWERTY の英字、記号と絵文字の一覧があります。設定の「かなは QWERTY（ローマ字入力）」をオンにすると、かなをローマ字で打てます（初期設定はオフ）
+- **打ち間違いの直しと AI の変換（カレンミックス）**: フリックとローマ字の打ち間違いを推測して、直した候補を出します。かなのフリックでは、押した場所や指を動かした向きも手がかりにします（その文を打っているあいだだけメモリに置き、保存しません）
+- **追加辞書**: アニメ・漫画・ゲーム、地元チェーン店、オーディオなど、パソコン版と同じ 11 種類の辞書が入っています。Android 版では、いつも全部オンです
+- **候補の帯からの編集**: 打っていないときに、全選択・切り取り・コピー・貼り付けができます。コピーした中身を読んだり覚えたりしません
+- **テーマ**: 「ライト」、オレンジの枠の「もずるみカラー」、枠のない「ダーク」から選べます。初期設定は端末に合わせて、明るい表示のときは「ライト」、暗い表示のときは「もずるみカラー」になります
+
+### インストール
+
+[最新版の APK](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk) をダウンロードして開いてください。版の番号が付いた `Mozlumi_v…_android_arm64.apk` も [最新のリリース](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest) にあります（中身は同じです）。
+
+- ダウンロードに使ったアプリ（Chrome など）からのインストールを許可するかを聞かれたら、「設定」で「この提供元のアプリを許可」をオンにしてください
+- Galaxy で「自動ブロッカー」がオンのときは、入れられません。「設定」→「セキュリティおよびプライバシー」→「自動ブロッカー」で、いったんオフにしてください
+- 入れたあと、もずるみを開いて「キーボードを有効にする」で「もずるみ」をオンにし、「キーボードを切り替える」で選びます
+- Android 10 以上、arm64（64 ビットの ARM）の端末だけです。動作を確認しているのは Galaxy S26 と Galaxy A56 です。AI のモデルが入っているので、APK は約 120 MB あります
+- AI（カレンミックス）は、対応している CPU を積んだ端末でだけ動きます。対応していない端末では AI を使わずに変換し、アプリの画面と設定に、そのことが出ます。動く端末・動かない端末の例は、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/) にあります
+- β 版のため、機種によっては打てなくなることがあります。ロック画面で打てなくなったときは、スマホを再起動してください。再起動した直後のロック画面では、スマホに最初から入っているキーボードでパスワードを入れられます
+- ファイルの SHA-256 は、リリースの説明と `.sha256` のファイルにあります
+
+### アップデート
+
+設定のいちばん下の「更新を確認」で、新しい版があるかを調べて更新できます。自動では確認しません。
+
+- **0.1.2 までの版から**: このボタンがないので、最新版の APK をダウンロードして、上から入れてください。設定や覚えた言葉は残ります
+- **お知らせがほしいとき**: このリポジトリの「Watch」→「Custom」で「Releases」に印を付けてください（GitHub のアカウントが要ります）。アプリからはお知らせしません
+
+アップデートは、このリポジトリの Releases だけで配ります。
+
+### 権限と通信
+
+- アプリが求める権限は、日本語入力として動くためのもの（BIND_INPUT_METHOD）、キーを押したときの振動（VIBRATE）、更新のためのもの（INTERNET・REQUEST_INSTALL_PACKAGES）だけです
+- 「更新を確認」でつなぐ相手は GitHub だけです。GitHub には、Web ページを開いたときと同じように、IP アドレスなどの接続の情報が伝わります。裏で通信することはありません
+- 打った文・候補・前の文を、ログに書きません
+
+### ライセンス・クレジット
+
+Mozc・Mozkey と同じく 3-Clause BSD License です（サードパーティのものを除く）。詳しくは [LICENSE](LICENSE) と、アプリの中のライセンスの画面を参照してください。
+
+- [Mozc](https://github.com/google/mozc) — Google
+- [Mozkey](https://github.com/koyasi777/mozkey) — koyasi777
+- AI のモデル [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf) — Miwa-Keita の [zenz-v3.2-small](https://huggingface.co/Miwa-Keita/zenz-v3.2-small) を Curren Lumi Project が追加学習（CC BY-SA 4.0）
+- 追加辞書 — 日本語版ウィキペディアと Wikidata の情報をもとに Curren Lumi Project が選んで作成（CC BY-SA 4.0）
+- llama.cpp — MIT License
+- 辞書・Material Symbols・アイコンの「も」の字形（Zen Maru Gothic、SIL Open Font License 1.1）など、ほかのものの表示は、アプリの中のライセンスの画面にあります
+
+---
+
+## English
+
+Mozlumi for Android is an unofficial Japanese input method for Android. Like [the desktop version of Mozlumi](https://github.com/Curren-Lumi-Project/mozlumi), it is based on [google/mozc](https://github.com/google/mozc). An AI model running on your phone, [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf), corrects typing mistakes in flick input and QWERTY romaji input. It is maintained by Curren Lumi Project (Curren Lumilia) and is not affiliated with Mozkey or Google.
+
+Download and usage guide (in Japanese): [Mozlumi for Android on カレンラボ](https://note.curren-lumi.blog/mozlumi-android/)
+
+**Download the latest version**: [Android (APK)](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
+
+> **This is a beta**: the current version is 0.1.3, and some things may not work well. This repository holds only the release APK and documents.
+
+> **Network access**: Mozlumi uses the network only when you tap 「更新を確認」 (check for updates) in the settings (GitHub). All conversion, including AI conversion, runs on your phone; what you type, learned words and settings are never sent anywhere.
+
+### Features
+
+- **Keyboards**: 12-key flick input (kana, letters and numbers), a QWERTY keyboard for letters, and lists of symbols and emoji. Turn on 「かなは QWERTY（ローマ字入力）」 in the settings to type kana in romaji (off by default)
+- **Typing correction and AI conversion (Curren mix)**: guesses typing mistakes in flick and romaji input and offers corrected candidates. For kana flick input, Mozlumi also uses where you pressed and the direction of the flick (kept only in memory while you are typing that sentence, never saved)
+- **Additional dictionaries**: the same 11 dictionaries as the desktop version, such as anime, manga and games, local chains, and audio. On Android, all of them are always on
+- **Editing from the candidate bar**: select all, cut, copy and paste while you are not typing. Mozlumi does not read or keep what you copy
+- **Themes**: light, 「もずるみカラー」 (Mozlumi Color, dark with orange outlines) and 「ダーク」 (dark without outlines). By default, Mozlumi follows your device: light, or Mozlumi Color in dark mode
+
+### Installation
+
+Download [the latest APK](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk) and open it. The numbered `Mozlumi_v…_android_arm64.apk` is also in [the latest release](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest) (the same file).
+
+- If you are asked whether to allow installs from the app you downloaded it with (such as Chrome), turn on "Allow from this source" in the settings
+- On Galaxy devices, the APK cannot be installed while Auto Blocker is on. Turn it off for a while in Settings → Security and privacy → Auto Blocker
+- After installing, open Mozlumi, turn it on with 「キーボードを有効にする」, and choose it with 「キーボードを切り替える」
+- Android 10 or later, arm64 only. Tested on Galaxy S26 and Galaxy A56. The APK is about 120 MB because it includes the AI model
+- The AI (Curren mix) runs only on devices with a supported CPU. On other devices, Mozlumi converts without the AI, and the app and the settings say so. Examples of supported and unsupported devices are on [カレンラボ](https://note.curren-lumi.blog/mozlumi-android/) (in Japanese)
+- This is a beta, and typing may not work on some devices. If you cannot type on the lock screen, restart your phone. Right after a restart, the lock screen uses the keyboard that came with your phone, so you can enter your password
+- The SHA-256 of the files is in the release notes and the `.sha256` file
+
+### Updates
+
+Tap 「更新を確認」 at the bottom of the settings to check for a new version and update. Mozlumi never checks automatically.
+
+- **From 0.1.2 or earlier**: these versions do not have the button. Download the latest APK and install it over the old version. Your settings and learned words are kept
+- **To be notified**: choose "Watch" → "Custom" → "Releases" on this repository (a GitHub account is needed). The app itself does not notify you
+
+Updates are published only in this repository's Releases.
+
+### Permissions and network access
+
+- The app asks only for the permission to work as an input method (BIND_INPUT_METHOD), vibration on key presses (VIBRATE), and updates (INTERNET and REQUEST_INSTALL_PACKAGES)
+- 「更新を確認」 connects only to GitHub. As with opening a web page, GitHub receives connection information such as your IP address. Nothing is sent in the background
+- Mozlumi does not log what you type, the candidates or the preceding text
+
+### License and credits
+
+3-Clause BSD License, like Mozc and Mozkey (except third-party parts). See [LICENSE](LICENSE) and the license screen in the app.
+
+- [Mozc](https://github.com/google/mozc) — Google
+- [Mozkey](https://github.com/koyasi777/mozkey) — koyasi777
+- AI model [Curren mix v1 small](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf) — fine-tuned by Curren Lumi Project from Miwa-Keita’s [zenz-v3.2-small](https://huggingface.co/Miwa-Keita/zenz-v3.2-small) (CC BY-SA 4.0)
+- Additional dictionaries — selected by Curren Lumi Project based on information from Japanese Wikipedia and Wikidata (CC BY-SA 4.0)
+- llama.cpp — MIT License
+- Notices for the dictionaries, Material Symbols, the 「も」 glyph of the icon (Zen Maru Gothic, SIL Open Font License 1.1) and others are in the license screen in the app
