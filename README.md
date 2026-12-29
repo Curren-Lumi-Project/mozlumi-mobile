@@ -10,7 +10,7 @@
 
 ## 日本語
 
-Mozlumi for Android（もずるみの Android 版）は、Android 用の非公式の日本語入力です。[パソコン版の Mozlumi](https://github.com/Curren-Lumi-Project/mozlumi) と同じく [google/mozc](https://github.com/google/mozc) をもとにしていて、スマホの中で動く AI のモデル「[カレンミックス](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf)」（Curren mix v1 small）で、フリック入力と QWERTY のローマ字入力の打ち間違いを直します。Curren Lumi Project（カレン ルミリア）が管理しています。Mozkey および Google とは関係ありません。
+もずるみ（Mozlumi）の Android 版は、Android 用の非公式の日本語入力です。[パソコン版のもずるみ](https://github.com/Curren-Lumi-Project/mozlumi) と同じく [google/mozc](https://github.com/google/mozc) をもとにしていて、スマホの中で動く AI のモデル「[カレンミックス](https://huggingface.co/Curren-Lumi-Project/curren-mix-v1-small-gguf)」（Curren mix v1 small）で、フリック入力と QWERTY のローマ字入力の打ち間違いを直します。Curren Lumi Project（カレン ルミリア、略して「かれるみ」）が管理しています。Mozkey および Google とは関係ありません。
 
 ダウンロードと使い方は、カレンラボの [もずるみ（Mozlumi）Android版](https://note.curren-lumi.blog/mozlumi-android/) にまとめています。
 
@@ -57,7 +57,15 @@ Mozlumi for Android（もずるみの Android 版）は、Android 用の非公�
 
 ### ライセンス・クレジット
 
-Mozc・Mozkey と同じく 3-Clause BSD License です（サードパーティのものを除く）。詳しくは [LICENSE](LICENSE) と、アプリの中のライセンスの画面を参照してください。
+アプリは、個人でも仕事でも無料で使えます。
+
+- Curren Lumi Project が作った部分の複製・改変・再配布・解析（リバースエンジニアリング）と、APK の再配布は、許可なくできません。紹介していただくときは、このページかカレンラボのページへのリンクでお願いします
+- Mozc・Mozkey など、ほかのライセンスの部分は、それぞれのライセンスのままです
+- 0.1.3（Build 31）までの版は、配布したときのライセンスのままです
+
+詳しくは [LICENSE](LICENSE) と、アプリの中のライセンスの画面を参照してください。
+
+使っているもの：
 
 - [Mozc](https://github.com/google/mozc) — Google
 - [Mozkey](https://github.com/koyasi777/mozkey) — koyasi777
@@ -117,7 +125,15 @@ Updates are published only in this repository's Releases.
 
 ### License and credits
 
-3-Clause BSD License, like Mozc and Mozkey (except third-party parts). See [LICENSE](LICENSE) and the license screen in the app.
+The app is free to use, for personal or business purposes.
+
+- You may not copy, modify, redistribute or reverse engineer the parts made by Curren Lumi Project, or redistribute the APK, without permission. Please link to this page or the カレンラボ page instead
+- Mozc, Mozkey and other parts under their own licenses remain under those licenses
+- 0.1.3 (Build 31) and earlier remain under the license they were distributed with
+
+See [LICENSE](LICENSE) and the license screen in the app for details.
+
+Mozlumi for Android uses:
 
 - [Mozc](https://github.com/google/mozc) — Google
 - [Mozkey](https://github.com/koyasi777/mozkey) — koyasi777

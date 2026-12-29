@@ -1,3 +1,74 @@
+Mozlumi for Android（もずるみ Android 版）
+
+Copyright 2026 Curren Lumi Project (Curren-Lumi-Project).
+All rights reserved.
+
+1. もずるみ Android 版のために Curren Lumi Project が作った部分
+
+次の「2」に当てはまらない部分（画面、キーボード、押した位置やフリックの
+動きを使った打ち間違いの直し方、Android 版のための変換エンジンの変更など）は、
+Curren Lumi Project が著作権を持ちます。
+
+  * 公式の配布ページから入手したアプリは、個人でも仕事でも、無料で使えます。
+  * Curren Lumi Project の許可なく、この部分を複製・改変・再配布すること、
+    取り出してほかのアプリやサービスに使うことはできません。
+  * この部分を、逆コンパイルやリバースエンジニアリングで解析することは
+    できません。
+  * アプリ（APK）の再配布もできません。紹介するときは、公式の配布ページへの
+    リンクにしてください。
+  * 法律で認められている行為は、制限しません。
+  * 現状のまま提供します。動作や、使ったことで生じた損害について、
+    法律で認められる範囲で責任を負いません。
+
+2. ほかのライセンスの部分
+
+下に書いてあるもの、アプリの中のライセンスの画面にあるもの（Mozc、Mozkey、
+llama.cpp、辞書、AI のモデルなど）には、それぞれのライセンスがそのまま
+当てはまります。「1」は、それらのライセンスで認められていることを制限しません。
+
+  * https://github.com/Curren-Lumi-Project/mozlumi で公開しているコードは、
+    下の「Mozlumi contributions (BSD-3-Clause)」のとおりです。
+  * もずるみ Android 版の 0.1.3（Build 31）までは、配布したときのライセンスの
+    ままです。
+
+---
+
+English
+
+1. Parts made by Curren Lumi Project for Mozlumi for Android
+
+The parts not covered by section 2, including the user interface, the keyboards,
+the correction of typing mistakes based on touch positions and flick movements,
+and the changes to the conversion engine made for the Android version, are
+copyrighted by Curren Lumi Project.
+
+  * You may use the app obtained from the official distribution pages free of
+    charge, for personal or business purposes.
+  * You may not copy, modify or redistribute these parts, or extract them for use
+    in other apps or services, without permission from Curren Lumi Project.
+  * You may not decompile or reverse engineer these parts.
+  * You may not redistribute the app (APK). Please link to the official
+    distribution pages instead.
+  * Nothing here limits what applicable law permits.
+  * The app is provided "as is", without warranty of any kind. To the extent
+    permitted by law, Curren Lumi Project is not liable for any damages arising
+    from its use.
+
+2. Parts under other licenses
+
+The items listed below and on the license screen in the app (Mozc, Mozkey,
+llama.cpp, the dictionaries, the AI model and others) remain under their own
+licenses. Section 1 does not limit any rights granted by those licenses.
+
+  * The code published at https://github.com/Curren-Lumi-Project/mozlumi is
+    licensed as described in "Mozlumi contributions (BSD-3-Clause)" below.
+  * Mozlumi for Android 0.1.3 (Build 31) and earlier remain under the license
+    they were distributed with.
+
+---
+
+Mozc
+
 Copyright 2010-2018, Google Inc.
 All rights reserved.
 
@@ -70,6 +141,8 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 Mozlumi contributions (BSD-3-Clause)
 
+This section applies to the code published at
+https://github.com/Curren-Lumi-Project/mozlumi.
 Except where otherwise indicated, original code and modifications contributed
 to Mozlumi are licensed under the BSD 3-Clause License below. This notice
 applies to the rights of the respective contributors; it does not replace
