@@ -16,15 +16,16 @@
 
 **最新版のダウンロード**: [Android 版（APK）](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
 
-> **β 版です**: いまは 0.1.3 です。うまく動かないところがあるかもしれません。このリポジトリには、配布用の APK と説明だけを置いています。
+> **β 版です**: いまは 0.1.4 です。うまく動かないところがあるかもしれません。このリポジトリには、配布用の APK と説明だけを置いています。
 
-> **外部との通信について**: 通信するのは、設定の「更新を確認」を押したときだけです（GitHub）。AI の変換を含め、変換はすべてスマホの中で行い、打った文・覚えた言葉・設定を外部に送ることはありません。
+> **外部との通信について**: 通信するのは、設定の「更新を確認」を押したときだけです（GitHub）。AI の変換を含め、変換はすべてスマホの中で行い、打った文・覚えた言葉・登録した単語・設定を外部に送ることはありません。
 
 ### 主な機能
 
 - **キーボード**: 12 キーのフリック入力（かな・英字・数字）と、QWERTY の英字、記号と絵文字の一覧があります。設定の「かなは QWERTY（ローマ字入力）」をオンにすると、かなをローマ字で打てます（初期設定はオフ）
 - **打ち間違いの直しと AI の変換（カレンミックス）**: フリックとローマ字の打ち間違いを推測して、直した候補を出します。かなのフリックでは、押した場所や指を動かした向きも手がかりにします（その文を打っているあいだだけメモリに置き、保存しません）
 - **追加辞書**: アニメ・漫画・ゲーム、地元チェーン店、オーディオなど、パソコン版と同じ 11 種類の辞書が入っています。Android 版では、いつも全部オンです
+- **単語登録**: 設定の「単語登録」で、よみと単語を登録できます（50,000 件まで）。Gboard で書き出した単語リストの取り込みと、バックアップの書き出しもできます
 - **候補の帯からの編集**: 打っていないときに、全選択・切り取り・コピー・貼り付けができます。コピーした中身を読んだり覚えたりしません
 - **テーマ**: 「ライト」、オレンジの枠の「もずるみカラー」、枠のない「ダーク」から選べます。初期設定は端末に合わせて、明るい表示のときは「ライト」、暗い表示のときは「もずるみカラー」になります
 
@@ -35,7 +36,7 @@
 - ダウンロードに使ったアプリ（Chrome など）からのインストールを許可するかを聞かれたら、「設定」で「この提供元のアプリを許可」をオンにしてください
 - Galaxy で「自動ブロッカー」がオンのときは、入れられません。「設定」→「セキュリティおよびプライバシー」→「自動ブロッカー」で、いったんオフにしてください
 - 入れたあと、もずるみを開いて「キーボードを有効にする」で「もずるみ」をオンにし、「キーボードを切り替える」で選びます
-- Android 10 以上、arm64（64 ビットの ARM）の端末だけです。動作を確認しているのは Galaxy S26 と Galaxy A56 です。AI のモデルが入っているので、APK は約 120 MB あります
+- 対応しているのは、Android 14 以上、arm64（64 ビットの ARM）の端末だけです。Android 13 にも入れられますが、サポート外です。動作を確認しているのは Galaxy S26 と Galaxy A56 です。AI のモデルが入っているので、APK は約 120 MB あります
 - AI（カレンミックス）は、対応している CPU を積んだ端末でだけ動きます。対応していない端末では AI を使わずに変換し、アプリの画面と設定に、そのことが出ます。動く端末・動かない端末の例は、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/) にあります
 - β 版のため、機種によっては打てなくなることがあります。ロック画面で打てなくなったときは、スマホを再起動してください。再起動した直後のロック画面では、スマホに最初から入っているキーボードでパスワードを入れられます
 - ファイルの SHA-256 は、リリースの説明と `.sha256` のファイルにあります
@@ -84,15 +85,16 @@ Download and usage guide (in Japanese): [Mozlumi for Android on カレンラボ]
 
 **Download the latest version**: [Android (APK)](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
 
-> **This is a beta**: the current version is 0.1.3, and some things may not work well. This repository holds only the release APK and documents.
+> **This is a beta**: the current version is 0.1.4, and some things may not work well. This repository holds only the release APK and documents.
 
-> **Network access**: Mozlumi uses the network only when you tap 「更新を確認」 (check for updates) in the settings (GitHub). All conversion, including AI conversion, runs on your phone; what you type, learned words and settings are never sent anywhere.
+> **Network access**: Mozlumi uses the network only when you tap 「更新を確認」 (check for updates) in the settings (GitHub). All conversion, including AI conversion, runs on your phone; what you type, learned words, registered words and settings are never sent anywhere.
 
 ### Features
 
 - **Keyboards**: 12-key flick input (kana, letters and numbers), a QWERTY keyboard for letters, and lists of symbols and emoji. Turn on 「かなは QWERTY（ローマ字入力）」 in the settings to type kana in romaji (off by default)
 - **Typing correction and AI conversion (Curren mix)**: guesses typing mistakes in flick and romaji input and offers corrected candidates. For kana flick input, Mozlumi also uses where you pressed and the direction of the flick (kept only in memory while you are typing that sentence, never saved)
 - **Additional dictionaries**: the same 11 dictionaries as the desktop version, such as anime, manga and games, local chains, and audio. On Android, all of them are always on
+- **User dictionary**: register words with their readings in 「単語登録」 in the settings (up to 50,000). You can also import word lists exported from Gboard, and export a backup
 - **Editing from the candidate bar**: select all, cut, copy and paste while you are not typing. Mozlumi does not read or keep what you copy
 - **Themes**: light, 「もずるみカラー」 (Mozlumi Color, dark with orange outlines) and 「ダーク」 (dark without outlines). By default, Mozlumi follows your device: light, or Mozlumi Color in dark mode
 
@@ -103,7 +105,7 @@ Download [the latest APK](https://github.com/Curren-Lumi-Project/mozlumi-mobile/
 - If you are asked whether to allow installs from the app you downloaded it with (such as Chrome), turn on "Allow from this source" in the settings
 - On Galaxy devices, the APK cannot be installed while Auto Blocker is on. Turn it off for a while in Settings → Security and privacy → Auto Blocker
 - After installing, open Mozlumi, turn it on with 「キーボードを有効にする」, and choose it with 「キーボードを切り替える」
-- Android 10 or later, arm64 only. Tested on Galaxy S26 and Galaxy A56. The APK is about 120 MB because it includes the AI model
+- Supports Android 14 or later, arm64 only. It can be installed on Android 13, but Android 13 is not supported. Tested on Galaxy S26 and Galaxy A56. The APK is about 120 MB because it includes the AI model
 - The AI (Curren mix) runs only on devices with a supported CPU. On other devices, Mozlumi converts without the AI, and the app and the settings say so. Examples of supported and unsupported devices are on [カレンラボ](https://note.curren-lumi.blog/mozlumi-android/) (in Japanese)
 - This is a beta, and typing may not work on some devices. If you cannot type on the lock screen, restart your phone. Right after a restart, the lock screen uses the keyboard that came with your phone, so you can enter your password
 - The SHA-256 of the files is in the release notes and the `.sha256` file
