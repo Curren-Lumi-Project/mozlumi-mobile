@@ -16,6 +16,8 @@
 
 **最新版のダウンロード**: [Android 版（APK）](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
 
+> **対応機種について**: フリックの打ち間違いは、スマホの中の AI（カレンミックス）が直しています。AI が動かない機種では、変換はできますが、もずるみの良さはほとんど出ません。入れる前に、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/#cpu) で対応機種を確かめてください。
+
 > **β 版です**: いまは 0.1.5 です。うまく動かないところがあるかもしれません。このリポジトリには、配布用の APK と説明だけを置いています。
 
 > **外部との通信について**: 通信するのは、設定の「更新を確認」を押したときだけです（GitHub）。AI の変換を含め、変換はすべてスマホの中で行い、打った文・覚えた言葉・登録した単語・設定を外部に送ることはありません。
@@ -38,7 +40,7 @@
 - Galaxy で「自動ブロッカー」がオンのときは、入れられません。「設定」→「セキュリティおよびプライバシー」→「自動ブロッカー」で、いったんオフにしてください
 - 入れたあと、もずるみを開いて「キーボードを有効にする」で「もずるみ」をオンにし、「キーボードを切り替える」で選びます
 - 対応しているのは、Android 14 以上、arm64（64 ビットの ARM）の端末だけです。Android 13 にも入れられますが、サポート外です。動作を確認しているのは Galaxy S26 と Galaxy A56 です。AI のモデルが入っているので、APK は約 120 MB あります
-- AI（カレンミックス）は、対応している CPU を積んだ端末でだけ動きます。対応していない端末では AI を使わずに変換し、アプリの画面と設定に、そのことが出ます。動く端末・動かない端末の例は、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/) にあります
+- AI（カレンミックス）は、対応している CPU を積んだ端末でだけ動きます。対応していない端末でも変換はできますが、フリックの打ち間違いはほとんど直せません。AI が動かないことは、アプリの画面と設定に出ます。動く端末・動かない端末の例は、[カレンラボのページ](https://note.curren-lumi.blog/mozlumi-android/) にあります
 - β 版のため、機種によっては打てなくなることがあります。ロック画面で打てなくなったときは、スマホを再起動してください。再起動した直後のロック画面では、スマホに最初から入っているキーボードでパスワードを入れられます
 - ファイルの SHA-256 は、リリースの説明と `.sha256` のファイルにあります
 
@@ -86,6 +88,8 @@ Download and usage guide (in Japanese): [Mozlumi for Android on カレンラボ]
 
 **Download the latest version**: [Android (APK)](https://github.com/Curren-Lumi-Project/mozlumi-mobile/releases/latest/download/Mozlumi_android_arm64.apk)
 
+> **Supported devices**: The AI running on your phone (Curren mix) corrects flick typing mistakes. On devices that cannot run the AI, conversion still works, but you will see little of what makes Mozlumi useful. Before installing, check the supported devices on [カレンラボ](https://note.curren-lumi.blog/mozlumi-android/#cpu) (in Japanese).
+
 > **This is a beta**: the current version is 0.1.5, and some things may not work well. This repository holds only the release APK and documents.
 
 > **Network access**: Mozlumi uses the network only when you tap 「更新を確認」 (check for updates) in the settings (GitHub). All conversion, including AI conversion, runs on your phone; what you type, learned words, registered words and settings are never sent anywhere.
@@ -108,7 +112,7 @@ Download [the latest APK](https://github.com/Curren-Lumi-Project/mozlumi-mobile/
 - On Galaxy devices, the APK cannot be installed while Auto Blocker is on. Turn it off for a while in Settings → Security and privacy → Auto Blocker
 - After installing, open Mozlumi, turn it on with 「キーボードを有効にする」, and choose it with 「キーボードを切り替える」
 - Supports Android 14 or later, arm64 only. It can be installed on Android 13, but Android 13 is not supported. Tested on Galaxy S26 and Galaxy A56. The APK is about 120 MB because it includes the AI model
-- The AI (Curren mix) runs only on devices with a supported CPU. On other devices, Mozlumi converts without the AI, and the app and the settings say so. Examples of supported and unsupported devices are on [カレンラボ](https://note.curren-lumi.blog/mozlumi-android/) (in Japanese)
+- The AI (Curren mix) runs only on devices with a supported CPU. On other devices, conversion still works, but most flick typing mistakes are not corrected. The app and the settings say when the AI cannot run. Examples of supported and unsupported devices are on [カレンラボ](https://note.curren-lumi.blog/mozlumi-android/) (in Japanese)
 - This is a beta, and typing may not work on some devices. If you cannot type on the lock screen, restart your phone. Right after a restart, the lock screen uses the keyboard that came with your phone, so you can enter your password
 - The SHA-256 of the files is in the release notes and the `.sha256` file
 
